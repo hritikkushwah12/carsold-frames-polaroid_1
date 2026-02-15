@@ -1,0 +1,21 @@
+{
+  "frameElements": [
+    {
+      "id": "polaroid_border",
+      "bitmap_url": "https://raw.githubusercontent.com/demouser/demo-repo/main/frames/polaroid_1/frame_elements/polaroid_border.png",
+      "normalizedBounds": { "left": 0, "top": 0, "right": 1, "bottom": 1 }
+    }
+  ],
+  "placeholders": [
+    {
+      "id": "ph_photo",
+      "type": "image",
+      "normalizedBounds": { "left": 0.1, "top": 0.1, "right": 0.9, "bottom": 0.8 }
+    },
+    {
+      "id": "ph_caption",
+      "type": "text",
+      "normalizedBounds": { "left": 0.1, "top": 0.85, "right": 0.9, "bottom": 0.95 }
+    }
+  ]
+}
